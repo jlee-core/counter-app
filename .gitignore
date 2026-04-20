@@ -1,0 +1,28 @@
+# Composer dependencies
+/vendor/
+
+/# Composer lock (必要に応じて)
+composer.lock
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Cache / temporary files
+/cache/
+/tmp/
+/storage/
+/uploads/
+
+# IDE / Editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PHPUnit / testing cache
+.phpunit.result.cache
